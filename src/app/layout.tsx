@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import CustomCursor from "@/app/components/CustomCursor";
 import "./globals.css";
-import AmuletTrail from "./components/AmuletTrail";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,7 +29,6 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <CustomCursor />
-        <AmuletTrail />
         {children}
       </body>
     </html>
